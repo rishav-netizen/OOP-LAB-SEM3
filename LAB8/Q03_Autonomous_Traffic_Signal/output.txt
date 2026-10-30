@@ -1,0 +1,2 @@
+Urban Signal green duration for 20 vehicles: 50 seconds
+Highway Signal green duration for 20 vehicles: 75 seconds

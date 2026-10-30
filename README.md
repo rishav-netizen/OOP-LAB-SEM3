@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Course-OOP%20Laboratory-success?style=for-the-badge&logo=bookstack" alt="Course">
   <img src="https://img.shields.io/badge/Semester-3rd%20Semester-purple?style=for-the-badge&logo=mortarboard" alt="Semester">
   <img src="https://img.shields.io/badge/University-IIIT%20Bhubaneswar-orange?**style**=for-the-badge&logo=googleclassroom" alt="University">
-  <img src="https://img.shields.io/badge/Total%20Labs-06%20Completed-brightgreen?style=for-the-badge&logo=checkmarx" alt="Labs Completed">
+  <img src="https://img.shields.io/badge/Total%20Labs-08%20Completed-brightgreen?style=for-the-badge&logo=checkmarx" alt="Labs Completed">
   <img src="https://img.shields.io/badge/Lab%20Test-01%20Completed-crimson?style=for-the-badge&logo=target" alt="Lab Test Completed">
 </p>
 
@@ -132,6 +132,26 @@ OOP/
 │   ├── main.py
 │   └── README.md
 │
+├── 📁 LAB7/                             # Lab 7: Inheritance
+│   ├── Q01_Railway_Ticket_Fare/
+│   ├── Q02_Digital_Image_Metadata/
+│   ├── Q03_Examination_Eligibility/
+│   ├── Q04_University_Resource_Access/
+│   ├── Q05_Smart_Agriculture/
+│   ├── OOP_LAB_7_8_CSE_B1.pdf
+│   ├── main.py
+│   └── README.md
+│
+├── 📁 LAB8/                             # Lab 8: Function Overriding & Polymorphism
+│   ├── Q01_Document_Export_System/
+│   ├── Q02_Electricity_Bill_Estimator/
+│   ├── Q03_Autonomous_Traffic_Signal/
+│   ├── Q04_Data_Backup_Policy/
+│   ├── Q05_Scholarship_Selection_System/
+│   ├── OOP_LAB_7_8_CSE_B1.pdf
+│   ├── main.py
+│   └── README.md
+│
 ├── 📁 TEST_1/                           # Lab Test 1: Core OOP Concepts & Dynamic Memory
 │   ├── Q1_Smart_Locker_Allocation/      # Dynamic Object Array, Overloaded setCode()
 │   ├── Q2_Drone_Battery_Monitor/        # Dynamic Objects, Overloaded update(), Friend Function
@@ -156,6 +176,8 @@ OOP/
 | 📕 **Lab 4** | **Friend Functions & Friend Classes** | Accessing private members via friend functions, cross-class bridging, manager/controller patterns | `10 / 10` | [PDF](./LAB4/OOP_LAB_4_B1.pdf) | [**Open →**](./LAB4/README.md) |
 | 📓 **Lab 5** | **Function Overloading** | Compile-time polymorphism, method signatures, parameter variations, array and pointer passing | `10 / 10` | [PDF](./LAB5/OOP_LAB_5_B1.pdf) | [**Open →**](./LAB5/README.md) |
 | 📔 **Lab 6** | **Operator Overloading** | Compile-time operator overloading, binary arithmetic, unary negation, prefix/postfix increment, relational/equality checks | `10 / 10` | [PDF](./LAB6/OOP_LAB_6_CSE_B1%20(1).pdf) | [**Open →**](./LAB6/README.md) |
+| 📕 **Lab 7** | **Inheritance** | Single, multilevel, hierarchical, multiple, and hybrid inheritance with virtual base classes | `5 / 5` | [PDF](./LAB7/OOP_LAB_7_8_CSE_B1.pdf) | [**Open →**](./LAB7/README.md) |
+| 📓 **Lab 8** | **Function Overriding & Polymorphism** | Dynamic polymorphism, virtual functions, abstract classes, base-class pointers, runtime method dispatch | `5 / 5` | [PDF](./LAB8/OOP_LAB_7_8_CSE_B1.pdf) | [**Open →**](./LAB8/README.md) |
 
 ---
 
@@ -202,7 +224,10 @@ OOP/
 - **Friend Classes:** Controller / Manager design patterns allowing full state inspection and manipulation across distinct classes.
 - **Function Overloading:** Compile-time polymorphism by varying function signatures (number, type, or order of parameters).
 - **Operator Overloading:** Compile-time polymorphism overloading binary arithmetic (`+`, `-`), unary negation (`-`), prefix/postfix increments (`++`), equality (`==`, `!=`), and relational comparisons (`<`, `>`).
-- **Inheritance & Polymorphism:** *(Upcoming)*
+- **Inheritance Architectures:** Single, multilevel, hierarchical, multiple, and hybrid inheritance models.
+- **Virtual Base Classes & Diamond Problem:** Eliminating duplicate subobjects in diamond inheritance using `virtual public` derivation.
+- **Function Overriding & Dynamic Polymorphism:** Late binding, `virtual` functions, `override` specifier, and base-class pointer dispatch (`Base*`).
+- **Abstract Classes & Interfaces:** Pure virtual functions (`= 0`) specifying polymorphic interface contracts.
 - **Templates & Exception Handling:** *(Upcoming)*
 
 ---
@@ -210,7 +235,7 @@ OOP/
 # 📈 Repository Progress
 
 ```text
-Progress: [████████████████████████░░░░░░] 60% (6 / 10 Modules)
+Progress: [████████████████████████████████░░] 80% (8 / 10 Modules)
 ```
 
 | Lab Module | Topic | Status | Solved |
@@ -222,8 +247,8 @@ Progress: [███████████████████████
 | **Lab 05** | Function Overloading | <span style="color:green">✔ **Completed**</span> | 10 / 10 |
 | **Test 01** | Lab Test 1: Core OOP Concepts (Set A) | <span style="color:green">✔ **Completed**</span> | 5 / 5 |
 | **Lab 06** | Operator Overloading | <span style="color:green">✔ **Completed**</span> | 10 / 10 |
-| **Lab 07** | Inheritance & Polymorphism | <span style="color:gray">⏳ *Coming Soon*</span> | — |
-| **Lab 08** | Virtual Functions & Abstract Classes | <span style="color:gray">⏳ *Coming Soon*</span> | — |
+| **Lab 07** | Inheritance | <span style="color:green">✔ **Completed**</span> | 5 / 5 |
+| **Lab 08** | Function Overriding & Polymorphism | <span style="color:green">✔ **Completed**</span> | 5 / 5 |
 | **Lab 09** | Templates & Exception Handling | <span style="color:gray">⏳ *Coming Soon*</span> | — |
 | **Lab 10** | File Handling & Streams | <span style="color:gray">⏳ *Coming Soon*</span> | — |
 

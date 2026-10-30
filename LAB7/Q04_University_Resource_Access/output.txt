@@ -1,0 +1,10 @@
+Student 1:
+Books Borrowed: 3
+Pending Lab Submissions: 0
+Status: Full resource access granted
+
+Student 2:
+Books Borrowed: 6
+Pending Lab Submissions: 2
+Status: Full resource access denied
+

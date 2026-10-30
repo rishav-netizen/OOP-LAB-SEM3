@@ -1,0 +1,4 @@
+Regular Candidate 101 (Attendance: 82.5%) - Eligible for examination
+Regular Candidate 102 (Attendance: 68%) - Not eligible for examination
+Reappear Candidate 201 (Attendance: 65%) - Eligible for examination
+Reappear Candidate 202 (Attendance: 52.5%) - Not eligible for examination

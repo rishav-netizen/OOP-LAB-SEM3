@@ -1,0 +1,4 @@
+Sensor ID: 101
+Temperature: 38.5 C
+Humidity: 65%
+Warning: Temperature or humidity is too high!

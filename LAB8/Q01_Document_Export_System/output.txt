@@ -1,0 +1,3 @@
+Exporting document as PDF file (.pdf)
+Exporting document as Text file (.txt)
+Exporting document as CSV file (.csv)

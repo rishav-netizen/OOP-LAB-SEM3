@@ -1,0 +1,6 @@
+Image Width: 1920 pixels
+Image Height: 1080 pixels
+Original Size: 2073600 pixels
+Compression Ratio: 25%
+Effective Size after Compression: 518400 pixels
+Encryption Algorithm: AES-256

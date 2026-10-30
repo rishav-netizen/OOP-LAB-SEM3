@@ -1,0 +1,4 @@
+Passenger Name: Ramesh Kumar
+Distance Travelled: 450 km
+Fare per km: Rs. 2.5
+Final Fare: Rs. 1012.5
